@@ -1,0 +1,279 @@
+/* Professional Portfolio Design: Sophisticated, Elegant, Timeless */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    line-height: 1.7;
+    color: #2c2c2c;
+    background: #fdfcfa;
+}
+
+/* Header & Navigation */
+header {
+    background: rgba(253, 252, 250, 0.98);
+    color: #2c2c2c;
+    padding: 1.5rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #e5e1da;
+}
+
+nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 3rem;
+}
+
+nav h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    font-family: 'Playfair Display', serif;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+    font-family: 'Lato', sans-serif;
+}
+
+nav a {
+    color: #2c2c2c;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: color 0.3s;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 1px;
+    background: #8b7355;
+    transition: width 0.3s;
+}
+
+nav a:hover {
+    color: #8b7355;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Hero Section */
+#hero {
+    background: linear-gradient(to bottom, #fdfcfa 0%, #f8f6f2 100%);
+    color: #2c2c2c;
+    padding: 200px 2rem 140px;
+    text-align: center;
+    margin-top: 80px;
+    border-bottom: 1px solid #e5e1da;
+}
+
+.hero-content h2 {
+    font-size: 4.5rem;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.02em;
+    font-family: 'Playfair Display', serif;
+}
+
+.hero-content p {
+    font-size: 1.375rem;
+    font-weight: 300;
+    color: #6b6b6b;
+    font-family: 'Lato', sans-serif;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+/* Sections */
+section {
+    padding: 6rem 2rem;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 3rem;
+    font-weight: 400;
+    margin-bottom: 2.5rem;
+    text-align: center;
+    color: #2c2c2c;
+    font-family: 'Playfair Display', serif;
+    position: relative;
+    padding-bottom: 1.5rem;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background: #8b7355;
+}
+
+/* About Section */
+#about {
+    background: white;
+    border-top: 1px solid #e5e1da;
+    border-bottom: 1px solid #e5e1da;
+}
+
+#about p {
+    text-align: center;
+    font-size: 1.25rem;
+    max-width: 750px;
+    margin: 0 auto;
+    color: #4a4a4a;
+    font-family: 'Lato', sans-serif;
+    line-height: 1.9;
+    font-weight: 300;
+}
+
+/* Projects Section */
+#projects {
+    background: #fdfcfa;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 3rem;
+    margin-top: 4rem;
+}
+
+.project-card {
+    background: white;
+    padding: 3rem 2.5rem;
+    border: 1px solid #e5e1da;
+    transition: all 0.4s ease;
+    position: relative;
+}
+
+.project-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: rgba(139, 115, 85, 0.03);
+    transition: width 0.4s ease;
+    z-index: 0;
+}
+
+.project-card:hover {
+    border-color: #8b7355;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.project-card:hover::before {
+    width: 100%;
+}
+
+.project-card h3 {
+    color: #2c2c2c;
+    margin-bottom: 1rem;
+    font-size: 1.75rem;
+    font-weight: 400;
+    font-family: 'Playfair Display', serif;
+    position: relative;
+    z-index: 1;
+}
+
+.project-card p {
+    color: #6b6b6b;
+    font-size: 1rem;
+    line-height: 1.8;
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    position: relative;
+    z-index: 1;
+}
+
+/* Contact Section */
+#contact {
+    background: white;
+    text-align: center;
+    border-top: 1px solid #e5e1da;
+}
+
+#contact p {
+    font-size: 1.125rem;
+    color: #6b6b6b;
+    font-family: 'Lato', sans-serif;
+    margin: 1.5rem 0;
+}
+
+#contact a {
+    color: #8b7355;
+    text-decoration: none;
+    font-weight: 400;
+    border-bottom: 1px solid #8b7355;
+    transition: all 0.3s;
+    font-family: 'Lato', sans-serif;
+    letter-spacing: 0.05em;
+}
+
+#contact a:hover {
+    color: #6b5540;
+    border-bottom-color: #6b5540;
+}
+
+/* Footer */
+footer {
+    background: #fdfcfa;
+    color: #999;
+    text-align: center;
+    padding: 3rem;
+    border-top: 1px solid #e5e1da;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.875rem;
+    letter-spacing: 0.1em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-content h2 {
+        font-size: 2.75rem;
+    }
+
+    .hero-content p {
+        font-size: 1.125rem;
+    }
+
+    nav ul {
+        gap: 1.5rem;
+    }
+
+    h2 {
+        font-size: 2.25rem;
+    }
+}
